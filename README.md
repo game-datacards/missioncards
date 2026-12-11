@@ -17,7 +17,7 @@ The cards come in two sizes, each with a no-bleed and a print-bleed variant. Eve
 
 In addition, a set of terrain layout cards shows the recommended terrain placement for each mission matchup:
 
-- **[`terrain/`](terrain/README.md)** — Tarot sized terrain layout cards, in no-bleed and print-bleed variants, each with a *with measurements* and a *without measurements* set. MTG sized versions are not available yet.
+- **[`terrain/`](terrain/README.md)** — Tarot sized terrain layout cards, in no-bleed and print-bleed variants, each with the base cards and transparent overlays for the measurements and the ruin letters. MTG sized versions are not available yet.
 
 Each deck lives in its own folder as individual card images, ready for printing. The `card-backs` folder holds the colour-coded reverse sides shared across each deck.
 
@@ -55,10 +55,10 @@ Print fronts and backs double-sided, or print fronts only and use sleeves with a
 
 ### Terrain layouts (`terrain/`)
 
-Tarot sized (70 x 120 mm) terrain layout cards showing the recommended terrain placement for each mission matchup. Every matchup comes as three alternative layouts. They are offered along two axes:
+Tarot sized (70 x 120 mm) terrain layout cards showing the recommended terrain placement for each mission matchup. Every matchup comes as three alternative layouts. They are offered as follows:
 
 - **Bleed** — `terrain/no-bleed/` (1653 x 2833 px) prints and trims at home; `terrain/bleed/` (1796 x 2976 px) adds a print bleed and cut marks for print-on-demand.
-- **Measurements** — a `with-measurements` set prints the placement / movement measurements onto the layout, and a `no-measurements` set leaves them off.
+- **Overlays** — a `base` set holds the layout cards. The `measurements` and `ruin-letters` sets hold transparent overlays of the same size, to place on top of a base card.
 
 Only Tarot sized versions exist for now; MTG sized terrain layouts are not available yet. See [`terrain/README.md`](terrain/README.md) for the full index.
 
